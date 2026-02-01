@@ -26,7 +26,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v4 # Lưu ý: Bản v4 là bản ổn định nhất hiện nay
+        uses: actions/checkout@v6 # Lưu ý: Bản v4 là bản ổn định nhất hiện nay
 
       # Action này sẽ tự cài npm, build dự án Astro và chuẩn bị file upload
       - name: Install, Build & Upload
