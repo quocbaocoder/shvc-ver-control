@@ -30,7 +30,7 @@ jobs:
 
       # Action này sẽ tự cài npm, build dự án Astro và chuẩn bị file upload
       - name: Install, Build & Upload
-        uses: withastro/action@v2
+        uses: withastro/action@v6
         # with:
           # package-manager: pnpm # Bỏ comment dòng này nếu bạn dùng pnpm
 
